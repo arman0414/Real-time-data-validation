@@ -1,0 +1,9 @@
+site_id,employee_id,department,hours_worked,shift_date,incident_count
+S001,E1001,Operations,8,2026/06/19,0
+S002,,Logistics,7.5,2026/06/19,1
+S003,E1003,,6,2026/06/20,0
+S004,E1004,Maintenance,-2,2026/06/20,0
+S005,E1005,Quality,26,2026/06/21,0
+S006,E1006,Operations,8,not-a-date,1
+S007,E1007,Safety,8,2026/06/22,-1
+S001,E1001,Operations,8,2026/06/19,0
